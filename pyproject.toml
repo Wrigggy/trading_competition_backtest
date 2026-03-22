@@ -1,0 +1,15 @@
+[project]
+name = "trading-competition-backtest"
+version = "0.1.0"
+description = "Historical backtest harness for the trading_competition strategy"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "pyyaml>=6.0.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
